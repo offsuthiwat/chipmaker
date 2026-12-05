@@ -1,4 +1,4 @@
-`default_nettype tt_um_servo_controller
+`default_nettype none
 
 module tt_um_servo_controller (
     input  wire [7:0] ui_in,    // Dedicated inputs
@@ -43,7 +43,6 @@ module tt_um_servo_controller (
     assign uo_out[1]   = (period_counter == 15'd0);
     assign uo_out[7:2] = 6'b000000;
 
-    // ป้องกัน Warning เรื่องขาไม่ได้ใช้งาน
     wire _unused = &{uio_in, 1'b0};
 
 endmodule
