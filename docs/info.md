@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This project implements a hardware 8-bit PWM controller for standard servo motors operating at 50Hz (20ms period) using a 1MHz system clock.
 
 ## How to test
 
-Explain how to use your project
+Set the 8-bit input `ui_in` between 0 and 250 to generate a pulse width from 1.0ms to 2.0ms on output pin `uo_out[0]`.
 
 ## External hardware
 
